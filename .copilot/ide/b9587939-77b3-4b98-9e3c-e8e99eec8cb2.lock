@@ -1,0 +1,14 @@
+{
+  "socketPath": "\\\\.\\pipe\\mcp-cb4c4a12-06c5-4672-9333-bc14d6c0b4db.sock",
+  "scheme": "pipe",
+  "headers": {
+    "Authorization": "Nonce 9fbc54e0-82c3-4737-9953-e61a5ecd6854"
+  },
+  "pid": 16984,
+  "ideName": "Visual Studio Code",
+  "timestamp": 1798628257769,
+  "workspaceFolders": [
+    "c:\\Users\\MOHIT\\Desktop\\Practice LWC"
+  ],
+  "isTrusted": true
+}
